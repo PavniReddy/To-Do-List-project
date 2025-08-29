@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Intermediate HTML, CSS & JS-Task 2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo"></span>
+      <span class="title">To Do List</span>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <ul id="navLinks" class="nav-links">
+        
+        <li><a href="#contact">Contact Form</a></li>
+        <li><a href="#todo">To-Do List</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="grid">
+    <section id="contact" class="card">
+      <h2>Contact Form</h2>
+
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Full Name <span aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+          <small class="error" id="nameError" role="alert"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          <small class="error" id="emailError" role="alert"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="password">Message <span aria-hidden="true">*</span></label>
+          <input id="password" name="password" type="password" placeholder="Todo@012" required />
+          <small class="error" id="messageError" role="alert"></small>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Login</button>
+          <p class="form-note">Fields marked * are required.</p>
+        </div>
+
+        <div class="form-success" id="formSuccess" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    
+    <section id="todo" class="card">
+      <h2>Dynamic To-Do List</h2>
+
+      <form id="todoForm" class="todo-form">
+        <input id="todoInput" type="text" placeholder="Add a task…" aria-label="New task" />
+        <button type="submit" class="btn">Add</button>
+      </form>
+
+      <ul id="todoList" class="todo-list" aria-live="polite"></ul>
+
+      <div class="todo-footer">
+        <button id="clearCompleted" class="btn btn-secondary">Clear Completed</button>
+        <span id="todoCount" class="muted">0 tasks</span>
+      </div>
+    </section>
+
+    
+  </main>
+
+  <footer class="site-footer">
+    <small>© ApexPlanet •Internship Task-2</small>
+  </footer>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
